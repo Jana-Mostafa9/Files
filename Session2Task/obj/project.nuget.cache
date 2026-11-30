@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZcvJgXAU7Jg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\DELL\\source\\repos\\Session2Task\\Session2Task\\Session2Task.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.24.2-preview.1\\microsoft.visualstudio.azure.containers.tools.targets.1.24.2-preview.1.nupkg.sha512"
+  ],
+  "logs": []
+}

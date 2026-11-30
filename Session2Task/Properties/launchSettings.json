@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Session2Task": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
